@@ -12,9 +12,7 @@
 
 **Mappings:**
 
-text file to csv file:
-
-csv file to db table:
+https://github.com/Katrinaish/knowledgeGraph/blob/master/malaCards_to_db/malaCardsToDb.docx
 
 **db table name:db entries in table:**
 
