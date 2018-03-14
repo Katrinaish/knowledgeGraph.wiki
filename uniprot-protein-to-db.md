@@ -18,6 +18,9 @@
 
 https://github.com/Katrinaish/knowledgeGraph/tree/master/uniprot_protein_seq_to_db
 
+https://github.com/Katrinaish/knowledgeGraph/tree/master/uniprot_protein_names_to_db
+
+
 
 **db table name:db entries in table**
 
