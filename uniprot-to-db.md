@@ -18,6 +18,6 @@ https://github.com/Katrinaish/knowledgeGraph/blob/master/uniprot_to_db/uniprot_n
 
 **db table name:db entries in table**
 
-names_vertices:556568
+names_vertices:556,568
 
 
