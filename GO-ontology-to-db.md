@@ -26,7 +26,7 @@
 
 https://github.com/Katrinaish/knowledgeGraph/tree/master/go_ontology_to_db
 
-**db table name:db entries in table:**
+**db table name:db entries in table**
 
 go_edges: 95643
 
