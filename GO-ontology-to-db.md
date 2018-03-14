@@ -10,12 +10,11 @@
 
 **rows in db table:**
 
- *goVertices*:  47136 - this is my file
-**44972 -- this is Larry's file;
+ *goVertices*:  44972
 
-  *goEdges*:  95643  
+ *goEdges*:  95643  
 
-  *uniprotGoEdges*:  2850015 
+ *uniprotGoEdges*:  2850015 
 
 **Procedure:**
 
@@ -25,11 +24,9 @@
 
 **Mappings:**
 
-xml file to csv file:
+https://github.com/Katrinaish/knowledgeGraph/tree/master/go_ontology_to_db
 
-csv file to db table:
+**db table name:db entries in table:**
 
-**db table name:**
-
-**db entries in table:**
-
+go_edges: 95643
+go_vertices: 44972
