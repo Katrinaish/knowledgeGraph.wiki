@@ -14,7 +14,6 @@
 
  *goEdges*:  95643  
 
- *uniprotGoEdges*:  2850015 
 
 **Procedure:**
 
