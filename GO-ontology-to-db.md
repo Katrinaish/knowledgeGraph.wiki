@@ -24,7 +24,7 @@
 
 **Mappings:**
 
-https://github.com/Katrinaish/knowledgeGraph/tree/master/go_ontology_to_db
+https://github.com/Katrinaish/knowledgeGraph/blob/master/go_ontology_to_db/go_ontology_to_db.docx
 
 **db table name:db entries in table**
 
