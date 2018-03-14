@@ -14,19 +14,10 @@ https://github.com/Katrinaish/knowledgeGraph/tree/master/uniprot_to_db
 
 **Mappings:**
 
-xml file to csv file: 
+https://github.com/Katrinaish/knowledgeGraph/blob/master/uniprot_to_db/uniprot_names_vertices.docx
 
+**db table name:db entries in table**
 
-csv file to db table: 
-
-
-**db table name:**                          **db entries in table**
-
-protein_seq_vertices
-
-uniprotID_to_ncbiTax_edges
-
-*uniprot_to_GO_edges* : 2850015
-
+names_vertices:556568
 
 
