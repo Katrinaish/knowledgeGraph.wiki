@@ -1,9 +1,9 @@
 **Procedure:**
 
-connect.py 
+edit database.ini script for db values
 
-config.py
+**Scripts:**
 
-database.ini
+https://github.com/Katrinaish/knowledgeGraph/tree/master/db_config
 
-**edit database.ini script for db values
+
