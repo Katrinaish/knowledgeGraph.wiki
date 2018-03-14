@@ -7,7 +7,6 @@
 
 1. parse gene ids from fasta file and file name for uniprot ref proteome ex. "UPF_dfd"
    a. update to db
-2. parse reference proteomes from XML file to 
 
 **Scripts:**
 
