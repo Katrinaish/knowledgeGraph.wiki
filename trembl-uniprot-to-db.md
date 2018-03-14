@@ -7,11 +7,13 @@
 **Procedure:**
 1. convert tab delimited to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/trembl_uniprot_to_db/
+
+
 **Mappings:**
-
-
-
-tab delimited file to db table: 
+https://github.com/Katrinaish/knowledgeGraph/blob/master/trembl_uniprot_to_db/parse_trembl.docx
 
 
 **db table name:**                          **db entries in table**
