@@ -10,6 +10,10 @@
 
 2. convert csv to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/malaCards_to_db
+
 **Mappings:**
 
 https://github.com/Katrinaish/knowledgeGraph/blob/master/malaCards_to_db/malaCardsToDb.docx
