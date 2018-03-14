@@ -8,13 +8,6 @@
 
 **Entries in Data for TypeDef tag:** 10
 
-**rows in db table:**
-
- *goVertices*:  44972
-
- *goEdges*:  95643  
-
-
 **Procedure:**
 
 1. convert OBO file to csv
