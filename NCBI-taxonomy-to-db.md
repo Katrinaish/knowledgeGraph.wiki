@@ -14,6 +14,10 @@ removed commas, double quotes
 
 1. convert csv to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/ncbi_taxonomy_to_db
+
 **Mappings:**
 
 https://github.com/Katrinaish/knowledgeGraph/blob/master/ncbi_taxonomy_to_db/ncbiTax_to_db.docx
