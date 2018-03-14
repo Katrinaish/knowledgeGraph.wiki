@@ -8,15 +8,6 @@
 
 **Entries in Data for TypeDef tag:** 10
 
-**rows in db table:**
-
- *goVertices*:  47136 - this is my file
-**44972 -- this is Larry's file;
-
-  *goEdges*:  95643  
-
-  *uniprotGoEdges*:  2850015 
-
 **Procedure:**
 
 1. convert OBO file to csv
@@ -28,13 +19,10 @@
 https://github.com/Katrinaish/knowledgeGraph/tree/master/uniprot_ref_proteome_to_db
 
 
-**Mappings:**
+**db table name:db entries in table**
 
-xml file to csv file:
+ *goVertices*:44972 
 
-csv file to db table:
+  *goEdges*:95643  
 
-**db table name:**
-
-**db entries in table:**
-
+  *uniprotGoEdges*:2850015 
