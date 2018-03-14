@@ -14,6 +14,6 @@
 
 https://github.com/Katrinaish/knowledgeGraph/blob/master/malaCards_to_db/malaCardsToDb.docx
 
-**db table name:db entries in table:**
+**db table name:db entries in table**
 
 malacards_vertices: 89829
