@@ -21,6 +21,10 @@
 
 2. convert csv to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/go_ontology_to_db
+
 **Mappings:**
 
 https://github.com/Katrinaish/knowledgeGraph/blob/master/go_ontology_to_db/go_ontology_to_db.docx
