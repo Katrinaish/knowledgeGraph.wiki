@@ -1,21 +1,8 @@
-**Data URL:** http://purl.obolibrary.org/obo/go.obo\
+**Data URL:** https://www.malacards.org/
 
-**Data format:** OBO
+**Data format:** Tab delimited text
 
-**OBO fields:** https://owlcollab.github.io/oboformat/doc/GO.format.obo-1_4.html#S.1 
-
-**Entries in Data for Term tag:** 47136
-
-**Entries in Data for TypeDef tag:** 10
-
-**rows in db table:**
-
- *goVertices*:  47136 - this is my file
-**44972 -- this is Larry's file;
-
-  *goEdges*:  95643  
-
-  *uniprotGoEdges*:  2850015 
+**Entries in Data:** 89829
 
 **Procedure:**
 
@@ -25,11 +12,10 @@
 
 **Mappings:**
 
-xml file to csv file:
+text file to csv file:
 
 csv file to db table:
 
-**db table name:**
+**db table name:db entries in table:**
 
-**db entries in table:**
-
+malacards_vertices: 89829
