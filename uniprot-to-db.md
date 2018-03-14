@@ -8,6 +8,10 @@
 1. convert xml file to csv 
 2. convert csv to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/uniprot_to_db
+
 **Mappings:**
 
 xml file to csv file: 
