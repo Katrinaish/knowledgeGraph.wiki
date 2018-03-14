@@ -13,6 +13,7 @@
 
 **Mappings:**
 
+https://github.com/Katrinaish/knowledgeGraph/blob/master/omim_to_db/omim_to_db.docx
 
 **db table name:db entries in table**
 
