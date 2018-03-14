@@ -11,6 +11,10 @@
 
 2. convert csv to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/omim_to_db
+
 **Mappings:**
 
 https://github.com/Katrinaish/knowledgeGraph/blob/master/omim_to_db/omim_to_db.docx
