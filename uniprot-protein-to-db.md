@@ -9,7 +9,7 @@
 
 **Procedure:**
 
-1. convert OBO file to csv
+1. convert XML file to csv
 
 2. convert csv to db table
 
