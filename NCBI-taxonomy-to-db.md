@@ -16,10 +16,11 @@ removed commas, double quotes
 
 **Mappings:**
 
-xml file to csv file:
+https://github.com/Katrinaish/knowledgeGraph/blob/master/ncbi_taxonomy_to_db/ncbiTax_to_db.docx
 
-csv file to db table:
 
-**db table name:**
+**db table name:db entries in table**
 
-**db entries in table:**
+uniprot_tax_edges: 1682712
+
+tax_vertices: 1682712
