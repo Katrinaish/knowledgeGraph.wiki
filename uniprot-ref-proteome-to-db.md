@@ -23,6 +23,11 @@
 
 2. convert csv to db table
 
+**Scripts:**
+
+https://github.com/Katrinaish/knowledgeGraph/tree/master/uniprot_ref_proteome_to_db
+
+
 **Mappings:**
 
 xml file to csv file:
